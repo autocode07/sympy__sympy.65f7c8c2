@@ -105,7 +105,7 @@ class Point(object):
         omega = interframe.ang_vel_in(outframe)
         alpha = interframe.ang_acc_in(outframe)
         self.set_acc(outframe, a2 + 2 * (omega ^ v) + a1 + (alpha ^ dist) +
-                (omega ^ (omega ^ dist)))
+                     (omega ^ (omega ^ dist)))
         return self.acc(outframe)
 
     def a2pt_theory(self, otherpoint, outframe, fixedframe):
